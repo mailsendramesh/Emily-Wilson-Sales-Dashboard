@@ -1,33 +1,37 @@
 # Test results — Emily Wilson Sales Dashboard
 
-## Environment and execution status
+SkillNexa Job ID: `vcJuT2KW9Fp4Ng8eRBtY`
 
-This report distinguishes source/data checks completed during implementation from browser/build/API checks that remain pending. No Chrome or Firefox browser session was available in this execution environment, and npm dependency installation did not complete before the environment timed out. Therefore no browser, production build, deployment, or live API event test is claimed as passed.
+## Verification summary
+
+The project was built locally, tested against a disposable copy of the SQLite database, pushed to GitHub, and deployed to Vercel. Results below distinguish direct command output from checks reported by the developer.
 
 | Check | Expected result | Actual result | Status | Evidence |
 |---|---|---|---|---|
-| Inspect client design references | Desktop 1440, tablet 768, mobile 390 supplied | All three PNG references inspected; sizes are 1440×900, 768×1000, 390×1120 | PASS (source inspection) | `design-references/*.png` |
-| Inspect original transaction dataset | 24 unique records | SQLite contains 24 records; no duplicate IDs | PASS (database inspection) | `api/sales.sqlite` |
-| Initial metrics | Revenue ₹1,36,400; transactions 24; pending 4; average paid order ₹8,525.00 | Independently calculated from the supplied SQLite rows and matches the client reference values | PASS (data calculation) | SQLite seed database |
-| Frontend dependency installation | `npm install` completes | Timed out in this environment | BLOCKED | Execution environment timeout |
-| TypeScript/Vite production build | `npm run build` succeeds | Not run; dependencies unavailable | NOT RUN | — |
-| Chrome and Firefox at 1440/768/390 | Compare against references; no clipping/overflow | Not run | NOT RUN | Capture actual screenshots after running locally |
-| Search and combined filters | Case-insensitive ID/customer; status + channel AND logic | Implemented in `TransactionTable`/`App`; browser behavior not executed | IMPLEMENTED, NOT BROWSER-VERIFIED | Source files |
-| Date/amount sorting | Numeric amount and date, both directions | Implemented; browser behavior not executed | IMPLEMENTED, NOT BROWSER-VERIFIED | Source files |
-| StatCard actions | Pending/Paid/all status behavior | Implemented; browser behavior not executed | IMPLEMENTED, NOT BROWSER-VERIFIED | `frontend/src/App.tsx` |
-| Empty state and reset | No-results message and reset action | Implemented; browser behavior not executed | IMPLEMENTED, NOT BROWSER-VERIFIED | `frontend/src/components/TransactionTable.tsx` |
-| API stop/retry and loading | Visible error, retry and loading state | Implemented; live server test not completed | IMPLEMENTED, NOT API-VERIFIED | `frontend/src/App.tsx` |
-| POST event + refresh | New row and metrics update without reload | Client API and refresh integration included; end-to-end test not completed | NOT VERIFIED | Follow README instructions |
-| Keyboard focus and console | Keyboard operation, visible focus, no console errors | Focus styles and semantic controls included; browser check not run | NOT VERIFIED | — |
-| Deployment | Live preview loads | Not deployed; no hosting account authorization/credentials supplied | PENDING | — |
+| Inspect client design references | Desktop 1440, tablet 768, mobile 390 supplied | Reference PNGs inspected; 1440×900, 768×1000, 390×1120 | PASS (source inspection) | `design-references/` |
+| Inspect original transaction dataset | 24 unique records | Original seed dataset contains 24 transactions | PASS (data inspection) | `api/sales.sqlite` |
+| Initial fixture metrics | Revenue ₹1,36,400; transactions 24; pending 4; average paid order ₹8,525.00 | Live Vercel fixture dashboard displays these values | PASS | Vercel preview |
+| Functional dashboard scenarios 1–8 | StatCard filtering, search, combined filters, sorting, reset and pagination | Developer reports all eight scenarios passed locally | PASS (developer-reported) | Local browser verification |
+| Responsive layouts | Desktop 1440×900, tablet 768×1000, mobile 390×1120 | Developer reports all three viewport checks passed | PASS (developer-reported) | Local browser verification |
+| API GET metrics | Return metrics from test database | Port 8766 returned revenue 142134, transactions 26, pending 4, average 7896.33 | PASS | PowerShell output |
+| API POST event | New valid event returns HTTP 201 | `TX-TEST-01` (Willow Office, ₹4,500, Paid, Online) inserted successfully | PASS | PowerShell output |
+| Duplicate transaction ID | Duplicate ID returns HTTP 409 | Reposting `TX-TEST-01` returned 409 Conflict | PASS | PowerShell output |
+| Frontend-to-API integration | Dashboard fetches test API data | Developer confirmed frontend displayed updated test API data after starting both servers | PASS (developer-confirmed) | Local browser verification |
+| TypeScript/Vite production build | `npm run build` succeeds | `tsc --noEmit && vite build`; 31 modules transformed; build completed in 912 ms | PASS | PowerShell build output |
+| Vercel deployment | Public fixture-mode preview loads | Deployed successfully; header shows “Preview data · fixture mode”; 24 transactions and fixture metrics render | PASS | https://emily-wilson-sales-dashboard.vercel.app |
+| GitHub repository | Source committed to remote repository | Public repository on `main`; commit visible in GitHub | PASS | https://github.com/mailsend ramesh/Emily-Wilson-Sales-Dashboard |
+| Chrome/Firefox cross-browser coverage | Verify both browsers at all target sizes | Full Chrome/Firefox matrix and version records not supplied | NOT FULLY VERIFIED | — |
+| Keyboard/accessibility audit | Keyboard operation and focus behavior audited | Semantic controls/focus styles are implemented; formal audit not supplied | NOT FULLY VERIFIED | — |
 
-## Required local verification before client submission
+## Test isolation and data integrity
 
-1. Run the local API and frontend using the README instructions.
-2. Execute all ten scenarios in `client-reference/TEST_CASES.txt`.
-3. Use a disposable copy of `api/sales.sqlite` for POST/duplicate-ID/error tests; preserve the supplied seed DB.
-4. Record actual Chrome and Firefox versions and exact viewport sizes.
-5. Capture genuine screenshots at 1440×900, 768×1000 and 390×1120, plus before/after POST event.
-6. Run `npm run build` and record its actual result.
-7. Deploy the fixture-mode frontend and replace the deployment placeholder in `COMPLETION_NOTE.txt`.
-8. Update this report with actual pass/fail results and evidence paths. Do not mark unexecuted tests as passed.
+- The POST and duplicate-ID tests were run against a disposable `api_test` copy on port 8766.
+- The test event was not added to the original fixture dataset. Therefore the public Vercel fixture-mode deployment correctly shows the original 24 transactions, not the 26 rows in the disposable API test database.
+- Do not deploy the local `127.0.0.1` API URL. Vercel's public deployment uses fixture mode because the local API is not publicly reachable.
+
+## Remaining limitations
+
+- A complete Chrome and Firefox cross-browser test matrix has not been documented.
+- A formal keyboard/accessibility audit has not been documented.
+- Google Drive submission-folder URL remains to be added if required by the client.
+
