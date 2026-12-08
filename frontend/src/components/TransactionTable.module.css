@@ -1,0 +1,411 @@
+
+.panel {
+  width: 100%;
+  min-width: 0;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #dce5e9;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.panel h2 {
+  margin: 0 0 14px;
+  color: #17263b;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* Filters */
+.filters {
+  display: grid;
+  grid-template-columns:
+    minmax(200px, 1.5fr)
+    minmax(150px, 1fr)
+    minmax(150px, 1fr)
+    auto;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.filters input,
+.filters select {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  padding: 0 11px;
+  color: #17263b;
+  background: #ffffff;
+  border: 1px solid #dce5e9;
+  border-radius: 7px;
+  font-family: Arial, system-ui, sans-serif;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.filters input::placeholder {
+  color: #82919d;
+}
+
+.filters input:focus-visible,
+.filters select:focus-visible {
+  outline: 2px solid #176b65;
+  outline-offset: 2px;
+  border-color: #176b65;
+}
+
+.filters button,
+.message button,
+.pagination button {
+  min-height: 38px;
+  padding: 0 15px;
+  color: #ffffff;
+  background: #176b65;
+  border: 1px solid #176b65;
+  border-radius: 7px;
+  font-family: Arial, system-ui, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.filters button {
+  width: auto;
+  min-width: 80px;
+  white-space: nowrap;
+}
+
+.filters button:hover,
+.message button:hover,
+.pagination button:not(:disabled):hover {
+  background: #10534e;
+  border-color: #10534e;
+}
+
+.filters button:focus-visible,
+.message button:focus-visible,
+.pagination button:focus-visible {
+  outline: 3px solid #176b6580;
+  outline-offset: 2px;
+}
+
+.filters button:disabled,
+.pagination button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Mobile sorting hidden on desktop */
+.mobileSort {
+  display: none;
+}
+
+/* Desktop table */
+.desktopTable {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 7px;
+}
+
+.desktopTable table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  color: #17263b;
+  font-family: Arial, system-ui, sans-serif;
+  font-size: 13px;
+  text-align: left;
+}
+
+.desktopTable thead {
+  background: #edf4f3;
+}
+
+.desktopTable th {
+  padding: 11px 10px;
+  color: #17263b;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.desktopTable th:first-child {
+  border-radius: 6px 0 0 6px;
+}
+
+.desktopTable th:last-child {
+  border-radius: 0 6px 6px 0;
+}
+
+.desktopTable th button {
+  padding: 0;
+  color: #17263b;
+  background: transparent;
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.desktopTable th button:hover {
+  color: #176b65;
+}
+
+.desktopTable th button:focus-visible {
+  outline: 2px solid #176b65;
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+.desktopTable td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #e2e8eb;
+  vertical-align: middle;
+}
+
+.desktopTable tbody tr:hover {
+  background: #f7faf9;
+}
+
+.desktopTable tbody tr:last-child td {
+  border-bottom: 1px solid #dce5e9;
+}
+
+.desktopTable td:first-child {
+  color: #405568;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Status badges */
+.status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 66px;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.paid {
+  color: #176b52;
+  background: #e8f5ee;
+}
+
+.pending {
+  color: #946313;
+  background: #fff4dc;
+}
+
+.refunded {
+  color: #a33e43;
+  background: #fbecee;
+}
+
+/* Mobile transaction rows */
+.mobileRows {
+  display: none;
+}
+
+.mobileRow {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px;
+  background: #ffffff;
+  border: 1px solid #dce5e9;
+  border-radius: 9px;
+}
+
+.mobileRow strong {
+  color: #17263b;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.mobileRow span {
+  color: #586b7c;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* Loading and empty messages */
+.message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 150px;
+  padding: 20px;
+  color: #586b7c;
+  background: #f8fafb;
+  border: 1px dashed #dce5e9;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.message p {
+  margin: 0;
+}
+
+/* Pagination */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid #e5ebee;
+  color: #586b7c;
+  font-size: 12px;
+}
+
+.pagination label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pagination select {
+  height: 34px;
+  padding: 0 8px;
+  color: #17263b;
+  background: #ffffff;
+  border: 1px solid #dce5e9;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.pagination select:focus-visible {
+  outline: 2px solid #176b65;
+  outline-offset: 2px;
+}
+
+.paginationInfo {
+  white-space: nowrap;
+}
+
+.paginationButtons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.paginationButtons span {
+  white-space: nowrap;
+}
+
+.pagination button {
+  min-height: 34px;
+  padding: 0 12px;
+  font-size: 12px;
+}
+
+/* Screen-reader-only content */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .filters {
+    grid-template-columns:
+      minmax(0, 1.5fr)
+      minmax(0, 1fr)
+      auto;
+  }
+
+  .pagination {
+    justify-content: flex-start;
+  }
+
+  .paginationButtons {
+    margin-left: auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .panel {
+    padding: 13px;
+    border-radius: 10px;
+  }
+
+  .panel h2 {
+    font-size: 17px;
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .filters input,
+  .filters select {
+    height: 42px;
+  }
+
+  .filters button {
+    width: 100%;
+    height: 40px;
+  }
+
+  .mobileSort {
+    display: block;
+    width: 100%;
+  }
+
+  .desktopTable {
+    display: none;
+  }
+
+  .mobileRows {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .mobileRow {
+    padding: 13px;
+  }
+
+  .pagination {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .pagination label {
+    justify-content: space-between;
+  }
+
+  .paginationInfo {
+    text-align: center;
+  }
+
+  .paginationButtons {
+    width: 100%;
+    justify-content: space-between;
+    margin-left: 0;
+  }
+}

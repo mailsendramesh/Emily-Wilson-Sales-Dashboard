@@ -1,0 +1,10 @@
+Emily Wilson — Interactive Sales Dashboard
+SkillNexa Job ID: vcJuT2KW9Fp4Ng8eRBtY
+
+Project source: This folder contains the React + TypeScript + Vite frontend, client-provided Python REST API, original SQLite seed database and backup, fixture data, supplied design references, README and test report.
+
+GitHub repository: PENDING — create repository under the freelancer's GitHub account and add URL here.
+Live frontend preview: PENDING — deploy frontend in fixture mode and add URL here.
+Google Drive submission folder: PENDING — create folder, grant authorized reviewer Viewer access and add URL here.
+
+Testing note: See TEST_RESULTS.md. Browser testing, production build, live API event verification and deployment are not yet completed. Do not submit this note with pending URLs or claim these checks as passed.

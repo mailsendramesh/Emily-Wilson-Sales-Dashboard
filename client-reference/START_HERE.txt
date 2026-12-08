@@ -1,0 +1,9 @@
+Job ID: vcJuT2KW9Fp4Ng8eRBtY | Emily Wilson sales dashboard
+Compensation: INR 948 | Deadline: 09 December 2026 | 3 business days
+Build the responsive React/TypeScript dashboard using the supplied references, fixtures and local REST API.
+1. Read INPUT_FILES/DESIGN_AND_API_GUIDE.txt and inspect all three designs. Start API and install frontend dependencies as described.
+2. Implement DashboardLayout and four reusable interactive StatCards; use semantic markup and CSS Modules.
+3. Implement TransactionTable with search, combined filters, sorting, loading/error/empty states and keyboard controls.
+4. Connect API and refresh; verify a new event appears without reload. Implement explicit fixture mode for hosted frontend if API is local.
+5. Execute INPUT_FILES/TEST_CASES.txt in Chrome and Firefox, capture genuine evidence and compare designs at all three widths.
+6. Build, push source to your own GitHub repository and deploy frontend to Vercel/Netlify or equivalent. Submit per checklist.

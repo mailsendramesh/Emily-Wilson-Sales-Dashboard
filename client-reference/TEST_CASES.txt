@@ -1,0 +1,11 @@
+Record actual browser/version, viewport, expected vs actual, pass/fail and evidence.
+1. Chrome and Firefox at 1440, 768, 390: compare reference screenshots; no clipping or horizontal scroll.
+2. Initial API metrics match all 24 records (paid revenue and paid average exclude pending/refunded).
+3. Search by ID and customer, case insensitive; combine status and channel filters.
+4. Sort date and numeric amount both directions; test card actions.
+5. Search nonexistent ID: empty state and reset.
+6. Stop API: error and retry; restart and refresh; loading state observable.
+7. POST supplied event with fresh ID; refresh without reload; new row and metrics update.
+8. Keyboard navigation and visible focus; check console errors.
+9. npm run build; deployed preview loads and supports filters; document fixture vs API mode.
+10. Verify CSS Modules, typed props, functional components/hooks, Airbnb React/JSX conventions and excluded node_modules/dist.

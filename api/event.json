@@ -1,0 +1,8 @@
+{
+  "id": "TX-TEST-01",
+  "date": "2026-12-06",
+  "customer": "Willow Office",
+  "amount": 4500,
+  "status": "Paid",
+  "channel": "Online"
+}

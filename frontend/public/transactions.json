@@ -1,0 +1,194 @@
+[
+  {
+    "id": "TX-1001",
+    "date": "2026-12-05",
+    "customer": "Northline Studio",
+    "amount": 13000,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TX-1002",
+    "date": "2026-12-05",
+    "customer": "Juniper Works",
+    "amount": 16800,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TX-1003",
+    "date": "2026-12-05",
+    "customer": "Harbor & Co",
+    "amount": 10700,
+    "status": "Pending",
+    "channel": "Partner"
+  },
+  {
+    "id": "TX-1004",
+    "date": "2026-12-05",
+    "customer": "Atlas Retail",
+    "amount": 8000,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TX-1005",
+    "date": "2026-12-05",
+    "customer": "Cedar Supply",
+    "amount": 4700,
+    "status": "Refunded",
+    "channel": "Retail"
+  },
+  {
+    "id": "TX-1006",
+    "date": "2026-12-05",
+    "customer": "Mosaic Labs",
+    "amount": 5900,
+    "status": "Paid",
+    "channel": "Partner"
+  },
+  {
+    "id": "TX-1007",
+    "date": "2026-12-04",
+    "customer": "Northline Studio",
+    "amount": 1300,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TX-1008",
+    "date": "2026-12-04",
+    "customer": "Juniper Works",
+    "amount": 9800,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TX-1009",
+    "date": "2026-12-04",
+    "customer": "Harbor & Co",
+    "amount": 14000,
+    "status": "Pending",
+    "channel": "Partner"
+  },
+  {
+    "id": "TX-1010",
+    "date": "2026-12-04",
+    "customer": "Atlas Retail",
+    "amount": 13000,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TX-1011",
+    "date": "2026-12-04",
+    "customer": "Cedar Supply",
+    "amount": 16600,
+    "status": "Refunded",
+    "channel": "Retail"
+  },
+  {
+    "id": "TX-1012",
+    "date": "2026-12-04",
+    "customer": "Mosaic Labs",
+    "amount": 3200,
+    "status": "Paid",
+    "channel": "Partner"
+  },
+  {
+    "id": "TX-1013",
+    "date": "2026-12-03",
+    "customer": "Northline Studio",
+    "amount": 9700,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TX-1014",
+    "date": "2026-12-03",
+    "customer": "Juniper Works",
+    "amount": 15300,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TX-1015",
+    "date": "2026-12-03",
+    "customer": "Harbor & Co",
+    "amount": 16900,
+    "status": "Pending",
+    "channel": "Partner"
+  },
+  {
+    "id": "TX-1016",
+    "date": "2026-12-03",
+    "customer": "Atlas Retail",
+    "amount": 2200,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TX-1017",
+    "date": "2026-12-03",
+    "customer": "Cedar Supply",
+    "amount": 10900,
+    "status": "Refunded",
+    "channel": "Retail"
+  },
+  {
+    "id": "TX-1018",
+    "date": "2026-12-03",
+    "customer": "Mosaic Labs",
+    "amount": 5500,
+    "status": "Paid",
+    "channel": "Partner"
+  },
+  {
+    "id": "TX-1019",
+    "date": "2026-12-02",
+    "customer": "Northline Studio",
+    "amount": 12700,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TX-1020",
+    "date": "2026-12-02",
+    "customer": "Juniper Works",
+    "amount": 12000,
+    "status": "Paid",
+    "channel": "Retail"
+  },
+  {
+    "id": "TX-1021",
+    "date": "2026-12-02",
+    "customer": "Harbor & Co",
+    "amount": 5200,
+    "status": "Pending",
+    "channel": "Partner"
+  },
+  {
+    "id": "TX-1022",
+    "date": "2026-12-02",
+    "customer": "Atlas Retail",
+    "amount": 5500,
+    "status": "Paid",
+    "channel": "Online"
+  },
+  {
+    "id": "TX-1023",
+    "date": "2026-12-02",
+    "customer": "Cedar Supply",
+    "amount": 7200,
+    "status": "Refunded",
+    "channel": "Retail"
+  },
+  {
+    "id": "TX-1024",
+    "date": "2026-12-02",
+    "customer": "Mosaic Labs",
+    "amount": 2500,
+    "status": "Paid",
+    "channel": "Partner"
+  }
+]
