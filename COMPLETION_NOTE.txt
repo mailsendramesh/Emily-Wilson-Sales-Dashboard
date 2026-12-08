@@ -1,10 +1,21 @@
 Emily Wilson — Interactive Sales Dashboard
 SkillNexa Job ID: vcJuT2KW9Fp4Ng8eRBtY
 
-Project source: This folder contains the React + TypeScript + Vite frontend, client-provided Python REST API, original SQLite seed database and backup, fixture data, supplied design references, README and test report.
+Project source: React + TypeScript + Vite frontend, client-provided Python REST API, original SQLite seed database and backup, fixture data, supplied design references, README and test report.
 
-GitHub repository: PENDING — create repository under the freelancer's GitHub account and add URL here.
-Live frontend preview: PENDING — deploy frontend in fixture mode and add URL here.
-Google Drive submission folder: PENDING — create folder, grant authorized reviewer Viewer access and add URL here.
+GitHub repository:
+https://github.com/mailsend ramesh/Emily-Wilson-Sales-Dashboard
 
-Testing note: See TEST_RESULTS.md. Browser testing, production build, live API event verification and deployment are not yet completed. Do not submit this note with pending URLs or claim these checks as passed.
+Live frontend preview:
+https://emily-wilson-sales-dashboard.vercel.app
+
+Deployment mode: Vercel static frontend using the supplied fixture data (`frontend/public/transactions.json`). The local API URL is not configured in the public deployment.
+
+Build: PASS — `npm run build` completed successfully (TypeScript check and Vite production build).
+
+API verification: PASS — disposable database test confirmed GET metrics, successful POST (201), and duplicate-ID rejection (409).
+
+Functional and responsive verification: Developer reports functional scenarios 1–8 and target viewport checks passed. See TEST_RESULTS.md for the distinction between developer-reported and directly evidenced checks.
+
+Google Drive submission folder: NOT PROVIDED — add a URL only if a Google Drive submission folder is required.
+
